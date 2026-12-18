@@ -42,3 +42,5 @@ FROM categorie
 INNER JOIN article ON categorie.id = article.categorie_id
 GROUP BY categorie.id
 HAVING COUNT(article.id) > 3
+
+
